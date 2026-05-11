@@ -1,0 +1,132 @@
+@use "../../styles/variables" as v;
+
+.skeleton {
+	width: 140px;
+	height: 36px;
+	border-radius: v.$radius-full;
+	background: linear-gradient(90deg, v.$color-bg-card 25%, v.$color-bg-elevated 50%, v.$color-bg-card 75%);
+	background-size: 200% 100%;
+	animation: shimmer 1.5s infinite;
+
+	@keyframes shimmer {
+		0% { background-position: -200% 0; }
+		100% { background-position: 200% 0; }
+	}
+}
+
+.loginWrapper {
+	display: flex;
+	align-items: center;
+
+	iframe {
+		border-radius: v.$radius-md !important;
+	}
+}
+
+.telegramWidget {
+	display: flex;
+	align-items: center;
+}
+
+.userMenu {
+	position: relative;
+}
+
+.userBtn {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 14px 6px 6px;
+	background: v.$glass-bg;
+	border: 1px solid v.$glass-border;
+	border-radius: v.$radius-full;
+	color: v.$color-font;
+	font-size: 0.875rem;
+	font-weight: 500;
+	cursor: pointer;
+	transition: v.$transition;
+
+	&:hover {
+		background: v.$glass-hover;
+		border-color: v.$color-primary;
+	}
+}
+
+.avatar {
+	width: 28px;
+	height: 28px;
+	background: v.$gradient-primary;
+	border-radius: 50%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 0.8rem;
+	font-weight: 700;
+	color: white;
+	flex-shrink: 0;
+}
+
+.dropdown {
+	position: absolute;
+	top: calc(100% + 8px);
+	right: 0;
+	min-width: 200px;
+	background: v.$color-bg-elevated;
+	border: 1px solid v.$glass-border;
+	border-radius: v.$radius-md;
+	box-shadow: v.$shadow-lg;
+	animation: dropIn 0.15s ease;
+	z-index: 100;
+
+	@keyframes dropIn {
+		from { opacity: 0; transform: translateY(-8px); }
+		to { opacity: 1; transform: translateY(0); }
+	}
+}
+
+.dropdownHeader {
+	padding: 14px 16px 10px;
+}
+
+.dropdownName {
+	font-weight: 600;
+	font-size: 0.9rem;
+	color: v.$color-font;
+}
+
+.dropdownUsername {
+	font-size: 0.8rem;
+	color: v.$color-primary-light;
+	margin-top: 2px;
+}
+
+.dropdownId {
+	font-size: 0.75rem;
+	color: v.$color-font-muted;
+	margin-top: 2px;
+}
+
+.divider {
+	border: none;
+	border-top: 1px solid v.$glass-border;
+	margin: 0;
+}
+
+.dropdownBtn {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	width: 100%;
+	padding: 10px 16px;
+	background: none;
+	border: none;
+	color: v.$color-error;
+	font-size: 0.875rem;
+	cursor: pointer;
+	transition: v.$transition;
+	text-align: left;
+
+	&:hover {
+		background: rgba(255, 101, 132, 0.08);
+	}
+}

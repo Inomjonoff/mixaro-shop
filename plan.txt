@@ -1,0 +1,39 @@
+===========================================================
+MIXARO SHOP 3.0 - FUNKSIONAL SINXRONIZATSIYA REJASI
+===========================================================
+Maqsad: Bot va Web App funksiyalarini 100% bir xil qilish.
+
+1. SAVATNI SINXRONLASHTIRISH (UNIFIED CART)
+--------------------------------------------
+* Muammo: Hozirda sayt savati LocalStorage'da, botniki esa xotirada.
+* Yechim: Savatni ma'lumotlar bazasiga (PostgreSQL/Redis) ko'chirish.
+* Vazifa: Foydalanuvchi saytda savatga narsa qo'shsa, botda "Savat" tugmasini bosganda o'sha mahsulotlar ko'rinishi shart.
+
+2. BUYURTMA BERISH TIZIMI (UNIFIED CHECKOUT)
+--------------------------------------------
+* Vazifa: Saytdagi "Buyurtma berish" tugmasi botdagi buyurtma berish logikasi bilan bir xil ishlashi kerak.
+* Vazifa: Sayt orqali berilgan buyurtma darhol botdagi adminlarga xabar bo'lib borishi va foydalanuvchi botiga "Buyurtmangiz qabul qilindi" xabari borishi.
+
+3. FOYDALANUVCHI PROFILI VA BALANS
+----------------------------------
+* Vazifa: Foydalanuvchining botdagi balansi, keshbeklari va referral linki saytning "Profil" qismida ham real vaqtda ko'rinishi.
+* Vazifa: Botda ro'yxatdan o'tishda kiritilgan telefon raqami saytda avtomatik chiqishi.
+
+4. BUYURTMALAR TARIXI (ORDER HISTORY)
+--------------------------------------
+* Vazifa: Foydalanuvchi barcha buyurtmalarini (saytda qilinganmi yoki botdami) har ikki platformada ham ko'ra olishi.
+
+5. MINI APP OPTIMIZATSIYASI (WEB APP)
+-------------------------------------
+* Vazifa: Saytni Telegram ichida ochilganda (Mini App) botning bir qismidek ko'rinishini ta'minlash.
+* Vazifa: Telegram'ning pastki ko'k tugmasidan (MainButton) buyurtmani yakunlash uchun foydalanish.
+
+AMALGA OSHIRISH TARTIBI:
+1-qadam: API'ni kengaytirish (Savat va Profil ma'lumotlarini olish uchun).
+2-qadam: Saytdagi LocalStorage savatini Database savatiga almashtirish.
+3-qadam: Bot menyusiga Mini App tugmalarini joylashtirish.
+4-qadam: To'lov tizimlarini har ikki tomonda bir xil sozlash.
+
+===========================================================
+Sinxronizatsiya = Mukammal Foydalanuvchi Tajribasi.
+===========================================================

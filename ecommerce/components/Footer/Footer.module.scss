@@ -1,0 +1,122 @@
+@use "../../styles/variables" as v;
+
+.footer {
+	background: v.$color-bg-secondary;
+	border-top: 1px solid v.$glass-border;
+	padding: 64px 40px 32px;
+	margin-top: 80px;
+
+	@media (max-width: 768px) {
+		padding: 48px 24px 28px;
+	}
+}
+
+.grid {
+	max-width: 1280px;
+	margin: 0 auto 48px;
+	display: grid;
+	grid-template-columns: 2fr 1fr 1fr;
+	gap: 48px;
+
+	@media (max-width: 768px) {
+		grid-template-columns: 1fr;
+		gap: 32px;
+	}
+}
+
+.brand {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.logo {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-family: 'Space Grotesk', sans-serif;
+	font-weight: 700;
+	font-size: 1.2rem;
+}
+
+.logoText {
+	background: v.$gradient-primary;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+}
+
+.tagline {
+	color: v.$color-font-muted;
+	font-size: 0.875rem;
+	line-height: 1.6;
+	max-width: 300px;
+}
+
+.tgBtn {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 9px 18px;
+	background: rgba(84, 169, 235, 0.1);
+	color: #54a9eb;
+	border: 1px solid rgba(84, 169, 235, 0.25);
+	border-radius: v.$radius-full;
+	font-size: 0.85rem;
+	font-weight: 600;
+	width: fit-content;
+	transition: v.$transition;
+
+	&:hover {
+		background: rgba(84, 169, 235, 0.2);
+		border-color: rgba(84, 169, 235, 0.5);
+	}
+}
+
+.links {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+
+	h4 {
+		font-size: 0.8rem;
+		font-weight: 700;
+		text-transform: uppercase;
+		letter-spacing: 0.08em;
+		color: v.$color-font-muted;
+		margin-bottom: 4px;
+	}
+
+	a {
+		color: v.$color-font-secondary;
+		font-size: 0.9rem;
+		transition: v.$transition;
+
+		&:hover {
+			color: v.$color-primary-light;
+		}
+	}
+}
+
+.bottom {
+	max-width: 1280px;
+	margin: 0 auto;
+	padding-top: 24px;
+	border-top: 1px solid v.$glass-border;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	flex-wrap: wrap;
+
+	span {
+		color: v.$color-font-muted;
+		font-size: 0.8rem;
+	}
+}
+
+.langs {
+	display: flex;
+	gap: 8px;
+	font-size: 1.2rem;
+}

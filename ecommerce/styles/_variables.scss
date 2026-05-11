@@ -1,0 +1,76 @@
+// ===== MIXARO SHOP - Premium Dark Theme =====
+
+// Colors - Dark Mode Base
+$color-bg: #0a0a0f;
+$color-bg-secondary: #111118;
+$color-bg-card: #16161e;
+$color-bg-elevated: #1e1e2a;
+
+// Legacy aliases (used by existing components)
+$color-font-light: #9090b0;
+$color-font-lighter: #5a5a7a;
+$color-gray-light: #1e1e2a;
+
+// Accent & Brand
+$color-primary: #6c63ff;
+$color-primary-light: #8b85ff;
+$color-primary-dark: #4f49cc;
+$color-accent: #ff6584;
+$color-accent2: #43e97b;
+
+// Glass morphism
+$glass-bg: rgba(255, 255, 255, 0.04);
+$glass-border: rgba(255, 255, 255, 0.08);
+$glass-hover: rgba(255, 255, 255, 0.07);
+
+// Typography
+$color-font: #f0f0ff;
+$color-font-secondary: #9090b0;
+$color-font-muted: #5a5a7a;
+
+// Status
+$color-success: #43e97b;
+$color-warning: #f6d365;
+$color-error: #ff6584;
+
+// Stars
+$color-stars: #ffd700;
+
+// Borders
+$color-border: rgba(255, 255, 255, 0.06);
+$color-border-hover: rgba(108, 99, 255, 0.4);
+
+// Gradients
+$gradient-primary: linear-gradient(135deg, #6c63ff 0%, #ff6584 100%);
+$gradient-accent: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+$gradient-hero: linear-gradient(135deg, #0a0a0f 0%, #1a0a2e 50%, #0a0a1a 100%);
+$gradient-card: linear-gradient(135deg, rgba(108, 99, 255, 0.08) 0%, rgba(255, 101, 132, 0.05) 100%);
+
+// Shadows
+$shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+$shadow-md: 0 4px 24px rgba(0, 0, 0, 0.4);
+$shadow-lg: 0 8px 48px rgba(0, 0, 0, 0.5);
+$shadow-glow: 0 0 30px rgba(108, 99, 255, 0.3);
+$shadow-glow-accent: 0 0 20px rgba(255, 101, 132, 0.3);
+
+// Transitions
+$transition: 0.3s all ease-in-out;
+$transition-fast: 0.15s all ease;
+$transition-slow: 0.5s all ease;
+$transition-product: 0.5s all ease; // legacy alias
+
+// Border radius
+$radius-sm: 8px;
+$radius-md: 12px;
+$radius-lg: 20px;
+$radius-xl: 28px;
+$radius-full: 9999px;
+
+// Spacing
+$space-xs: 4px;
+$space-sm: 8px;
+$space-md: 16px;
+$space-lg: 24px;
+$space-xl: 40px;
+$space-2xl: 64px;
+$space-3xl: 96px;

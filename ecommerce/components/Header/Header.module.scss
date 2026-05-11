@@ -1,0 +1,252 @@
+@use "../../styles/variables" as v;
+
+.header {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	z-index: 1000;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 16px 40px;
+	background: rgba(10, 10, 15, 0.6);
+	backdrop-filter: blur(20px);
+	-webkit-backdrop-filter: blur(20px);
+	border-bottom: 1px solid transparent;
+	transition: v.$transition;
+	gap: 24px;
+
+	@media (max-width: 768px) {
+		padding: 14px 20px;
+		flex-wrap: wrap;
+	}
+
+	&.scrolled {
+		background: rgba(10, 10, 15, 0.95);
+		border-bottom-color: v.$glass-border;
+		box-shadow: 0 4px 32px rgba(0, 0, 0, 0.4);
+	}
+}
+
+// Logo
+.logo {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-family: 'Space Grotesk', sans-serif;
+	font-weight: 700;
+	font-size: 1.2rem;
+	text-decoration: none;
+	flex-shrink: 0;
+}
+
+.logoIcon {
+	font-size: 1.4rem;
+}
+
+.logoText {
+	background: v.$gradient-primary;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+}
+
+.logoBadge {
+	color: v.$color-font-secondary;
+	font-weight: 400;
+	font-size: 1rem;
+}
+
+// Nav
+.nav {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+
+	@media (max-width: 900px) {
+		display: none;
+	}
+}
+
+.navLink {
+	padding: 8px 16px;
+	border-radius: v.$radius-full;
+	font-size: 0.9rem;
+	font-weight: 500;
+	color: v.$color-font-secondary;
+	transition: v.$transition;
+
+	&:hover {
+		color: v.$color-font;
+		background: v.$glass-bg;
+	}
+
+	&.active {
+		color: v.$color-primary-light;
+		background: rgba(108, 99, 255, 0.12);
+	}
+}
+
+// Controls
+.controls {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-shrink: 0;
+}
+
+// Language Switcher
+.langWrapper {
+	position: relative;
+}
+
+.langBtn {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 7px 12px;
+	background: v.$glass-bg;
+	border: 1px solid v.$glass-border;
+	border-radius: v.$radius-full;
+	color: v.$color-font-secondary;
+	font-size: 0.8rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: v.$transition;
+
+	&:hover {
+		border-color: v.$color-primary;
+		color: v.$color-font;
+	}
+}
+
+.langDropdown {
+	position: absolute;
+	top: calc(100% + 8px);
+	right: 0;
+	background: v.$color-bg-elevated;
+	border: 1px solid v.$glass-border;
+	border-radius: v.$radius-md;
+	overflow: hidden;
+	box-shadow: v.$shadow-lg;
+	animation: dropIn 0.15s ease;
+	z-index: 200;
+
+	@keyframes dropIn {
+		from { opacity: 0; transform: translateY(-6px); }
+		to { opacity: 1; transform: translateY(0); }
+	}
+}
+
+.langOption {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	width: 100%;
+	padding: 10px 16px;
+	background: none;
+	border: none;
+	color: v.$color-font-secondary;
+	font-size: 0.85rem;
+	cursor: pointer;
+	white-space: nowrap;
+	transition: v.$transition;
+
+	&:hover {
+		background: v.$glass-hover;
+		color: v.$color-font;
+	}
+
+	&.langActive {
+		color: v.$color-primary-light;
+		background: rgba(108, 99, 255, 0.08);
+	}
+}
+
+// Hamburger
+.hamburger {
+	display: none;
+	flex-direction: column;
+	gap: 5px;
+	padding: 8px;
+	cursor: pointer;
+	background: none;
+	border: none;
+
+	@media (max-width: 900px) {
+		display: flex;
+	}
+}
+
+.bar {
+	display: block;
+	width: 22px;
+	height: 2px;
+	background: v.$color-font;
+	border-radius: 2px;
+	transition: v.$transition;
+
+	&.open {
+		&:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+		&:nth-child(2) { opacity: 0; }
+		&:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+	}
+}
+
+// Mobile Nav
+.mobileNav {
+	width: 100%;
+	order: 4;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding-top: 8px;
+	border-top: 1px solid v.$glass-border;
+	animation: slideDown 0.2s ease;
+
+	@keyframes slideDown {
+		from { opacity: 0; transform: translateY(-8px); }
+		to { opacity: 1; transform: translateY(0); }
+	}
+}
+
+.mobileLink {
+	padding: 12px 16px;
+	border-radius: v.$radius-md;
+	font-size: 0.95rem;
+	font-weight: 500;
+	color: v.$color-font-secondary;
+	transition: v.$transition;
+
+	&:hover {
+		color: v.$color-font;
+		background: v.$glass-bg;
+	}
+
+	&.active {
+		color: v.$color-primary-light;
+		background: rgba(108, 99, 255, 0.1);
+	}
+}
+
+.mobileLangRow {
+	display: flex;
+	gap: 8px;
+	padding: 8px 16px 4px;
+}
+
+.mobileLangBtn {
+	font-size: 1.4rem;
+	background: none;
+	border: 1px solid v.$glass-border;
+	border-radius: v.$radius-md;
+	padding: 6px 10px;
+	cursor: pointer;
+	transition: v.$transition;
+
+	&:hover, &.langActive {
+		border-color: v.$color-primary;
+		background: rgba(108, 99, 255, 0.1);
+	}
+}

@@ -1,0 +1,75 @@
+@use "../../styles/variables" as v;
+
+.bottomNav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 64px;
+    background: rgba(17, 17, 24, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-top: 1px solid v.$glass-border;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 8px;
+    z-index: 1000;
+    padding-bottom: env(safe-area-inset-bottom);
+
+    @media (min-width: 900px) {
+        display: none;
+    }
+}
+
+.navItem {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    color: v.$color-font-muted;
+    text-decoration: none;
+    transition: v.$transition;
+    height: 100%;
+
+    &.active {
+        color: v.$color-primary-light;
+    }
+}
+
+.iconWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon {
+    font-size: 1.5rem;
+}
+
+.badge {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    background: v.$color-primary;
+    color: white;
+    font-size: 0.65rem;
+    font-weight: 700;
+    min-width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 4px;
+    border: 2px solid #111118;
+}
+
+.label {
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+}
